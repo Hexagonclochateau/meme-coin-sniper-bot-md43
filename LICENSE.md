@@ -1,4 +1,4 @@
-# 
+# Enhance your trading with ultimate meme coin sniper bot | front-running + liquidity-pool-analysis, the #1 meme coin sniper bot. Includes front-running and liquidity-pool-analysis
 
 
 
